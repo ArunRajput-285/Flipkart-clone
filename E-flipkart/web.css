@@ -271,3 +271,39 @@ body{
     width: 150px;
     padding: 25px;
 }
+
+
+/* footer */
+
+.footer{
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    background-color: black;
+    margin-top: 40px;
+
+}
+
+.footer .footertext{
+     margin-inline: 150px;
+}
+
+.footertext h2{ 
+    color: rgb(254, 254, 254);
+    font-weight: bold;
+    font-size: 18px
+}
+
+
+.footertext p{
+    margin-top: 30px;
+    color: white;
+    
+}
+
+/* hover */
+
+h2:hover{
+    text-decoration: underline;
+    color: red;
+}
